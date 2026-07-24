@@ -1,0 +1,22 @@
+# Secrets
+creds
+*.env
+.env*
+
+# Dependencies
+node_modules/
+
+# Local artifacts / dumps
+screenshots/
+*.png
+aria-*.txt
+*-home.html
+debug-*-network.json
+home-mp.json
+sample-list-mp.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
